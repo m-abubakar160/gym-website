@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymm</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <div class="logo"></div>
+            </div>
+
+            <!-- Hamburger Button (mobile only) -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="" class="active">HOME</a></li>
+                <li><a href="#HOME">WHY US?</a></li>
+                <li><a href="#CLASSES">CLASSES</a></li>
+                <li><a href="#SERVICES">SERVICES</a></li>
+                <li><a href="#OUR TEAM">OUR TEAM</a></li>
+                <li><a href="#GALLERY">GALLERY</a></li>
+                <li><a href="#OUR PLANS">OUR PLANS</a></li>
+                <li><a href="#CONTACT">CONTACT</a></li>
+            </ul>
+
+            <div class="social-icons" id="nav-social">
+                <a href="#"><i class="fas fa-search search-icon"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero-section">
+            <div class="hero-content">
+                <p class="subtitle">SHAPE YOUR MUSCLES</p>
+                <h1>BE <span>STRONG</span></h1>
+                <h1>TRAINING HARD</h1>
+                <a href="#" class="hero-btn">GET INFO</a>
+            </div>
+        </div>
+
+        <div class="first_content" id="HOME">
+            <div class="first_content_headings">
+                <p class="first_content_1">Why chose us?</p>
+                <p class="first_content_2">PUSH YOUR LIMITS FORWARD</p>
+            </div>
+            <section class="features-section">
+                <div class="feature-box">
+                    <div class="icon-circle">
+                        <i class="fa-solid fa-person-biking"></i>
+                    </div>
+                    <h3>Modern equipment</h3>
+                    <p>Train with state-of-the-art gym equipment designed to improve strength, endurance, and performance. Our modern machines and fitness tools provide a safe, comfortable, and effective workout experience for beginners and professionals alike.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon-circle">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Healthy nutrition plan</h3>
+                    <p>Achieve your fitness goals with a balanced and personalized nutrition plan. Our healthy meal guidance helps you maintain energy, build strength, and support a healthier lifestyle every day.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon-circle">
+                        <i class="fa-solid fa-chart-gantt"></i>
+                    </div>
+                    <h3>Professional Training Plan</h3>
+                    <p>Get expert-guided workout programs designed by professional trainers to help you build strength, improve fitness, and achieve your goals with effective and structured training sessions.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon-circle">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3>Unique to your needs</h3>
+                    <p>Every fitness journey is different, which is why we offer personalized training and workout plans tailored to your goals, lifestyle, and fitness level for the best possible results.</p>
+                </div>
+            </section>
+        </div>
+
+        <section class="our-classes-section" id="CLASSES">
+            <div class="classes-title">
+                <span class="classes-title1">OUR CLASSES</span>
+                <h3 class="classes-title2">WHAT WE CAN OFFER</h3>
+            </div>
+            <div class="classes-container">
+                <div class="classes-card">
+                    <div class="image-box">
+                        <img src="images/weight-lifting.jpg" alt="weight lifting image">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">STRENGTH</span>
+                        <h3>WEIGHTLIFTING</h3>
+                        <div class="arrow-btn"><a href="#"><i class="fas fa-chevron-right"></i></a></div>
+                    </div>
+                </div>
+                <div class="classes-card">
+                    <div class="image-box">
+                        <img src="images/yoga.jpg" alt="yoga image">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">YOGA</span>
+                        <h3>RELAXING BODY</h3>
+                        <div class="arrow-btn"><a href="#"><i class="fas fa-chevron-right"></i></a></div>
+                    </div>
+                </div>
+                <div class="classes-card">
+                    <div class="image-box">
+                        <img src="images/cardio.jpg" alt="cardio image">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">CARDIO</span>
+                        <h3>STRENGTHEN HEART</h3>
+                        <div class="arrow-btn"><a href="#"><i class="fas fa-chevron-right"></i></a></div>
+                    </div>
+                </div>
+                <div class="classes-card">
+                    <div class="image-box">
+                        <img src="images/weight-loss.jpg" alt="weight loss image">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">WEIGHT LOSS</span>
+                        <h3>WEIGHT REDUCTION</h3>
+                        <div class="arrow-btn"><a href="#"><i class="fas fa-chevron-right"></i></a></div>
+                    </div>
+                </div>
+                <div class="classes-card">
+                    <div class="image-box">
+                        <img src="images/muscle-gain.jpg" alt="muscle gain image">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">MUSCLE GAIN</span>
+                        <h3>INCREASING MUSCLES SIZE</h3>
+                        <div class="arrow-btn"><a href="#"><i class="fas fa-chevron-right"></i></a></div>
+                    </div>
+                </div>
+                <div class="classes-card">
+                    <div class="image-box">
+                        <img src="images/boxing.jpg" alt="boxing image">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">BOXING</span>
+                        <h3>COMBAT SPORTS & MARTIAL ART</h3>
+                        <div class="arrow-btn"><a href="#"><i class="fas fa-chevron-right"></i></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="our-services-section" id="SERVICES">
+            <div class="services-title">
+                <span class="services-title1">OUR SERVICES</span>
+                <h3 class="services-title2">WHAT WE OFFERS TO YOU</h3>
+            </div>
+            <div class="services-container">
+                <div class="services-card">
+                    <div class="services-image-box">
+                        <img src="images/PHYSICAL-THERAPY.jpg" alt="physical therapy">
+                    </div>
+                    <h3>PHYSICAL THERAPY</h3>
+                </div>
+                <div class="services-card">
+                    <div class="services-image-box">
+                        <img src="images/steam-bath2.jpg" alt="steam bath">
+                    </div>
+                    <h3>STEAM BATH</h3>
+                </div>
+                <div class="services-card">
+                    <div class="services-image-box">
+                        <img src="images/massage-therapy.jpg" alt="massage therapy">
+                    </div>
+                    <h3>MASSAGE THERAPY</h3>
+                </div>
+                <div class="services-card">
+                    <div class="services-image-box">
+                        <img src="images/locker-room.jpg" alt="massage therapy">
+                    </div>
+                    <h3>LOCKER ROOM</h3>
+                </div>
+                <div class="services-card">
+                    <div class="services-image-box">
+                        <img src="images/parking_&_security.jpg" alt="massage therapy">
+                    </div>
+                    <h3>PARKING & SECURITY</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="our-tram-section" id="OUR TEAM">
+            <div class="team-title">
+                <span class="team-title1">OUR TEAM</span>
+                <h3 class="team-title2">TRAIN WITH EXPERTS</h3>
+            </div>
+            <div class="team-container">
+                <div class="team-card">
+                    <div class="team-image-box">
+                        <img src="images/gym-trainer1.jpg" alt="Gym trainer 1">
+                    </div>
+                    <div class="team-content">
+                        <span class="team-member-name">JHON</span>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image-box">
+                        <img src="images/gym-trainer2.jpg" alt="Gym trainer 2">
+                    </div>
+                    <div class="team-content">
+                        <span class="team-member-name">REBECCA</span>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image-box">
+                        <img src="images/gym-trainer3.jpg" alt="Gym trainer 3">
+                    </div>
+                    <div class="team-content">
+                        <span class="team-member-name">JESSICA</span>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-image-box">
+                        <img src="images/gym-trainer4.jpg" alt="Gym trainer 4">
+                    </div>
+                    <div class="team-content">
+                        <span class="team-member-name">RICHARD</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="our-gallery-section" id="GALLERY">
+            <div class="gallery-title">
+                <span class="gallery-title1">GALLERY</span>
+                <h3 class="gallery-title2">TRAIN WITH EXPERTS</h3>
+            </div>
+            <div class="gallery-container">
+                <div class="gallery-card">
+                    <div class="gallery-image-box">
+                        <img src="images/gallery-image1.jpg" alt="Gallery Image">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-image-box">
+                        <img src="images/gallery-image2.jpg" alt="Gallery Image">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-image-box">
+                        <img src="images/gallery-image3.jpg" alt="Gallery Image">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-image-box">
+                        <img src="images/gallery-image4.jpg" alt="Gallery Image">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-image-box">
+                        <img src="images/gallery-image5.jpg" alt="Gallery Image">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-image-box">
+                        <img src="images/gallery-image7.jpg" alt="Gallery Image">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-image-box">
+                        <img src="images/gallery-image6.jpg" alt="Gallery Image">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-image-box">
+                        <img src="images/gallery-image8.jpg" alt="Gallery Image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="our-plans-section" id="OUR PLANS">
+            <div class="our-plans-title">
+                <span class="our-plans-title1">OUR PLANS</span>
+                <h3 class="our-plans-title2">CHOOSE YOUR PRICING PLAN</h3>
+            </div>
+            <div class="our-plans-container">
+                <div class="our-plans-card">
+                    <h3 class="our-plan-name">1 WEEK UNLIMITED</h3>
+                    <div class="our-price-box"><span class="currency">$ 6.0</span></div>
+                    <p class="plan-subtitle">SINGLE CLASS</p>
+                    <ul class="features-list">
+                        <li>Free riding</li>
+                        <li>Unlimited equipments</li>
+                        <li>Personal trainer</li>
+                        <li>Weight losing classes</li>
+                        <li>Boxing</li>
+                        <li>No time restriction</li>
+                    </ul>
+                    <a href="#" class="enroll-btn">ENROLL NOW</a>
+                </div>
+                <div class="our-plans-card">
+                    <h3 class="our-plan-name">1 Month UNLIMITED</h3>
+                    <div class="our-price-box"><span class="currency">$ 20.0</span></div>
+                    <p class="plan-subtitle">SINGLE CLASS</p>
+                    <ul class="features-list">
+                        <li>Free riding</li>
+                        <li>Unlimited equipments</li>
+                        <li>Personal trainer</li>
+                        <li>Weight losing classes</li>
+                        <li>Boxing</li>
+                        <li>No time restriction</li>
+                    </ul>
+                    <a href="#" class="enroll-btn">ENROLL NOW</a>
+                </div>
+                <div class="our-plans-card">
+                    <h3 class="our-plan-name">6 Month UNLIMITED</h3>
+                    <div class="our-price-box"><span class="currency">$ 99.0</span></div>
+                    <p class="plan-subtitle">SINGLE CLASS</p>
+                    <ul class="features-list">
+                        <li>Free riding</li>
+                        <li>Unlimited equipments</li>
+                        <li>Personal trainer</li>
+                        <li>Weight losing classes</li>
+                        <li>Boxing</li>
+                        <li>No time restriction</li>
+                    </ul>
+                    <a href="#" class="enroll-btn">ENROLL NOW</a>
+                </div>
+                <div class="our-plans-card">
+                    <h3 class="our-plan-name">12 Month UNLIMITED</h3>
+                    <div class="our-price-box"><span class="currency">$ 199.0</span></div>
+                    <p class="plan-subtitle">SINGLE CLASS</p>
+                    <ul class="features-list">
+                        <li>Free riding</li>
+                        <li>Unlimited equipments</li>
+                        <li>Personal trainer</li>
+                        <li>Weight losing classes</li>
+                        <li>Boxing</li>
+                        <li>No time restriction</li>
+                    </ul>
+                    <a href="#" class="enroll-btn">ENROLL NOW</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-section" id="CONTACT">
+        <div class="footer-container">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <img src="images/AK-logo.png" alt="GYM LOGO">
+                </div>
+                <p>Best gym, where fitness meets motivation and results. We provide modern equipment, professional trainers, and a supportive environment to help you achieve your health and fitness goals.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-tips">
+                <h2>CONTACT</h2>
+                <div class="footer-about-contact">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>(+92)-3270049199</span><br>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>(+92)-3270049199</span><br>
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>abubakar0049199@gmail.com</span><br>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>F-17 Markaz, Islamabad.</span>
+                </div>
+            </div>
+            <div class="footer-timing">
+                <h2>GYM Timing</h2>
+                <div class="tips-timing">
+                    <div class="timing-row">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>Mon - Fri: 7:00am - 10:00pm</span>
+                    </div>
+                    <div class="timing-row2">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>Sat - Sun: 7:00am - 08:00pm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-bar">
+            <p>Copyright ©2026 All rights reserved | This template is made with <span class="heart">❤</span> by <span class="author">Muhammad Abu Bakar</span></p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        const navSocial = document.getElementById('nav-social');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('open');
+            navLinks.classList.toggle('open');
+            navSocial.classList.toggle('open');
+        });
+
+        // Close menu when a link is clicked
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('open');
+                navLinks.classList.remove('open');
+                navSocial.classList.remove('open');
+            });
+        });
+    </script>
+</body>
+</html>
